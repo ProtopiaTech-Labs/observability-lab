@@ -1,0 +1,15 @@
+{
+  "name": "Observability lab",
+  "image": "ghcr.io/protopiatech/observability-lab@sha256:ccae1d39c1c534c94bd9110481eb4072769dbc60c54e789af5da3d469e282637",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb"
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    }
+  }
+}
